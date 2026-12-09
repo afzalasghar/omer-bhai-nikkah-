@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr. & Mrs. Omer | Nikah Mubarak</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ background:#061b15;
+ color:#f8e7b0;
+ font-family:'Playfair Display',serif;
+ overflow-x:hidden;
+ text-align:center;
+}
+
+body:before{
+ content:"";
+ position:fixed;inset:0;
+ pointer-events:none;
+ background:
+ radial-gradient(ellipse at 50% 20%,#174d35 0%,transparent 60%),
+ radial-gradient(ellipse at 50% 100%,#38230e 0%,transparent 55%);
+ z-index:-1;
+}
+
+#particles{
+ position:fixed;inset:0;
+ pointer-events:none;z-index:1;
+}
+
+.particle{
+ position:absolute;
+ width:3px;height:3px;
+ border-radius:50%;
+ background:#f8d77b;
+ box-shadow:0 0 12px #ffd76d;
+ animation:float linear infinite;
+}
+
+@keyframes float{
+ 0%{transform:translateY(105vh);opacity:0}
+ 20%{opacity:1}
+ 100%{transform:translateY(-10vh);opacity:0}
+}
+
+header{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ padding:30px 18px;
+ position:relative;
+ overflow:hidden;
+}
+
+.top-label{
+ font-family:Cinzel,serif;
+ letter-spacing:6px;
+ font-size:11px;
+ color:#e5c77a;
+ animation:fade 2s ease;
+}
+
+h1{
+ font-family:Cinzel,serif;
+ font-size:clamp(35px,8vw,76px);
+ font-weight:500;
+ letter-spacing:4px;
+ margin:22px 0;
+ color:#f8e5aa;
+ text-shadow:0 0 20px #b38a36,0 0 50px #9c742c;
+ animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+ from{text-shadow:0 0 15px #b38a36}
+ to{text-shadow:0 0 35px #f8d77b,0 0 70px #b38a36}
+}
+
+.script{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(30px,6vw,48px);
+ color:#eacb7e;
+}
+
+.rings{
+ font-size:100px;
+ margin:30px 0;
+ filter:drop-shadow(0 0 20px #d9b75e);
+ animation:ringFloat 4s ease-in-out infinite;
+}
+
+@keyframes ringFloat{
+ 0%,100%{transform:translateY(0) rotate(-5deg)}
+ 50%{transform:translateY(-20px) rotate(5deg)}
+}
+
+.subtitle{
+ letter-spacing:3px;
+ font-size:12px;
+ color:#e6d7ae;
+ margin-top:15px;
+}
+
+button{
+ background:linear-gradient(135deg,#e8cc7a,#a67c32);
+ border:1px solid #f8e5aa;
+ color:#14251a;
+ padding:14px 27px;
+ border-radius:30px;
+ font-family:Cinzel,serif;
+ font-size:11px;
+ letter-spacing:2px;
+ cursor:pointer;
+ margin:12px;
+ transition:.3s;
+}
+
+button:hover{
+ transform:scale(1.07);
+ box-shadow:0 0 25px #d8b45b;
+}
+
+section{
+ position:relative;
+ z-index:2;
+ padding:90px 20px;
+ max-width:850px;
+ margin:auto;
+}
+
+h2{
+ font-family:Cinzel,serif;
+ font-size:clamp(23px,5vw,35px);
+ color:#edcf80;
+ font-weight:400;
+ letter-spacing:3px;
+ margin-bottom:28px;
+}
+
+.line{
+ width:100px;height:1px;
+ background:#d6b45d;
+ margin:25px auto;
+}
+
+.message{
+ line-height:2.1;
+ font-size:17px;
+ color:#f1e8d1;
+}
+
+.dua{
+ border:1px solid #a88b4c;
+ border-radius:20px;
+ padding:35px 25px;
+ background:linear-gradient(145deg,#123c2b99,#071a1499);
+ box-shadow:0 0 35px #c6a44b19;
+ line-height:2.1;
+ font-size:17px;
+}
+
+.gift{
+ font-size:100px;
+ display:inline-block;
+ cursor:pointer;
+ transition:.5s;
+ filter:drop-shadow(0 0 15px #d6b45d);
+ animation:giftFloat 3s infinite;
+}
+
+@keyframes giftFloat{
+ 50%{transform:translateY(-12px)}
+}
+
+.gift:hover{transform:scale(1.2) rotate(10deg)}
+
+#surprise{
+ display:none;
+ margin-top:25px;
+ color:#f4d78d;
+ font-family:'Great Vibes',cursive;
+ font-size:34px;
+ line-height:1.5;
+ animation:fade 1.5s;
+}
+
+.roses{
+ font-size:30px;
+ letter-spacing:12px;
+ margin:30px 0;
+ animation:fade 3s infinite alternate;
+}
+
+footer{
+ padding:55px 15px;
+ font-family:Cinzel,serif;
+ font-size:11px;
+ letter-spacing:3px;
+ color:#cdb77d;
+}
+
+@keyframes fade{
+ from{opacity:0;transform:translateY(15px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+@media(max-width:500px){
+ .message,.dua{font-size:15px}
+ section{padding:65px 22px}
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<header>
+ <div class="top-label">A BEAUTIFUL BEGINNING • A LIFETIME TOGETHER</div>
+
+ <div class="rings">💍</div>
+
+ <div class="script">Celebrating the union of</div>
+
+ <h1>MR. & MRS.<br>OMER</h1>
+
+ <div class="line"></div>
+
+ <p class="subtitle">TWO HEARTS • ONE JOURNEY • FOREVER</p>
+
+ <p class="script" style="margin-top:30px">
+ Nikah Mubarak ❤️
+ </p>
+
+ <button onclick="document.getElementById('blessing').scrollIntoView({behavior:'smooth'})">
+ OPEN YOUR SPECIAL GIFT
+ </button>
+
+ <button onclick="toggleMusic()" id="musicBtn">
+ ♫ PLAY BACKGROUND MUSIC
+ </button>
+</header>
+
+<section>
+ <div class="roses">🌹 ✨ 🌹</div>
+ <h2>A NEW CHAPTER BEGINS</h2>
+ <div class="line"></div>
+
+ <p class="message">
+ Today marks the beginning of a beautiful journey,
+ two souls choosing each other, two hearts becoming
+ one, and two lives creating a story together.
+ <br><br>
+ May this special bond bring endless happiness,
+ beautiful memories, and countless reasons to smile.
+ May every new day make your love stronger.
+ </p>
+</section>
+
+<section id="blessing">
+ <h2>A HEARTFELT PRAYER</h2>
+ <div class="line"></div>
+
+ <div class="dua">
+ May Allah bless your marriage with endless love,
+ happiness, peace, and understanding.
+
+ <br><br>
+
+ May you always stand beside each other through
+ every happiness and every hardship.
+
+ <br><br>
+
+ May you become each other's greatest strength,
+ biggest supporter, safest place, and best friend.
+
+ <br><br>
+
+ May you always respect one another, forgive each
+ other's mistakes, understand each other's silence,
+ and never stop choosing each other.
+
+ <br><br>
+
+ May your home always be filled with laughter,
+ kindness, blessings, and beautiful memories.
+
+ <br><br>
+
+ May Allah protect your relationship from every
+ hardship and keep your hearts connected forever.
+
+ <br><br>
+
+ **May you grow old together, holding hands,
+ supporting each other's dreams, and loving each
+ other more with every passing year.**
+
+ <br><br>
+
+ Ameen. ❤️
+ </div>
+</section>
+
+<section>
+ <h2>A LITTLE SURPRISE FOR YOU</h2>
+ <div class="line"></div>
+
+ <p class="message">
+ A little virtual gift, filled with lots of love
+ and best wishes.
+ </p>
+
+ <div style="margin-top:35px">
+  <div class="gift" onclick="openGift()">🎁</div>
+  <p style="color:#e5c77a;font-size:12px;letter-spacing:2px">
+   TAP TO OPEN YOUR GIFT
+  </p>
+  <div id="surprise">
+   Your greatest gift is each other. ❤️
+   <br>
+   May your forever be beautiful!
+   <br>
+   🌹💍🌹
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="rings">✨</div>
+ <h2>HERE'S TO FOREVER</h2>
+ <div class="line"></div>
+
+ <p class="script">Two souls, one beautiful destiny.</p>
+
+ <p class="message" style="margin-top:25px">
+ Congratulations on your Nikah, Omer!
+ <br>
+ Wishing you both a lifetime of love,
+ peace, laughter, and togetherness.
+ </p>
+
+ <div class="roses">🌹 💍 🌹</div>
+
+ <p class="top-label">WITH LOVE & BEST WISHES</p>
+ <p class="script" style="margin-top:15px">Your Cousin ❤️</p>
+</section>
+
+<footer>
+ MADE WITH LOVE • FOREVER & ALWAYS
+ <br><br>
+ MR. & MRS. OMER
+</footer>
+
+<script>
+// Floating golden particles
+const particleBox=document.getElementById('particles');
+
+for(let i=0;i<65;i++){
+ const p=document.createElement('div');
+ p.className='particle';
+ p.style.left=Math.random()*100+'%';
+ p.style.animationDuration=(5+Math.random()*10)+'s';
+ p.style.animationDelay=Math.random()*10+'s';
+ p.style.opacity=Math.random();
+ particleBox.appendChild(p);
+}
+
+// Rose petals
+for(let i=0;i<16;i++){
+ const r=document.createElement('div');
+ r.innerHTML='🌹';
+ r.style.cssText=`
+ position:fixed;
+ left:${Math.random()*100}%;
+ top:-50px;
+ font-size:${12+Math.random()*13}px;
+ opacity:.45;
+ pointer-events:none;
+ z-index:1;
+ animation:float ${9+Math.random()*10}s linear infinite;
+ animation-delay:${Math.random()*10}s;
+ `;
+ document.body.appendChild(r);
+}
+
+// Interactive gift
+function openGift(){
+ const box=document.getElementById('surprise');
+ box.style.display='block';
+ box.scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+// Original soft instrumental using Web Audio
+let audioContext;
+let musicPlaying=false;
+let musicTimer;
+let noteIndex=0;
+
+const melody=[261.63,329.63,392,329.63,293.66,349.23,440,392];
+
+function playNote(){
+ if(!musicPlaying)return;
+
+ const notes=[melody[noteIndex%melody.length],
+              melody[(noteIndex+2)%melody.length]/2];
+
+ notes.forEach((frequency,index)=>{
+  const osc=audioContext.createOscillator();
+  const gain=audioContext.createGain();
+
+  osc.type='sine';
+  osc.frequency.value=frequency;
+  gain.gain.setValueAtTime(0,audioContext.currentTime);
+  gain.gain.linearRampToValueAtTime(
+   index===0?.035:.018,audioContext.currentTime+.3
+  );
+  gain.gain.exponentialRampToValueAtTime(
+   .001,audioContext.currentTime+2
+  );
+
+  osc.connect(gain);
+  gain.connect(audioContext.destination);
+
+  osc.start();
+  osc.stop(audioContext.currentTime+2);
+ });
+
+ noteIndex++;
+ musicTimer=setTimeout(playNote,850);
+}
+
+function toggleMusic(){
+ const btn=document.getElementById('musicBtn');
+
+ if(!audioContext){
+  audioContext=new(window.AudioContext||window.webkitAudioContext)();
+ }
+
+ if(audioContext.state==='suspended')audioContext.resume();
+
+ if(!musicPlaying){
+  musicPlaying=true;
+  playNote();
+  btn.innerText='♫ PAUSE BACKGROUND MUSIC';
+ }else{
+  musicPlaying=false;
+  clearTimeout(musicTimer);
+  btn.innerText='♫ PLAY BACKGROUND MUSIC';
+ }
+}
+</script>
+
+</body>
+</html>

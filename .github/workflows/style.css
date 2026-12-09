@@ -1,0 +1,231 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #061b15;
+  color: #f8e7b0;
+  font-family: 'Playfair Display', serif;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 20%, #174d35 0%, transparent 60%),
+    radial-gradient(ellipse at 50% 100%, #38230e 0%, transparent 55%);
+  z-index: -1;
+}
+
+#particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.particle {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: #f8d77b;
+  box-shadow: 0 0 12px #ffd76d;
+  animation: float linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(105vh); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+.top-label {
+  font-family: Cinzel, serif;
+  letter-spacing: 6px;
+  font-size: 11px;
+  color: #e5c77a;
+}
+
+h1 {
+  font-family: Cinzel, serif;
+  font-size: clamp(35px, 8vw, 76px);
+  font-weight: 500;
+  letter-spacing: 4px;
+  margin: 22px 0;
+  color: #f8e5aa;
+  text-shadow: 0 0 20px #b38a36, 0 0 50px #9c742c;
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 15px #b38a36; }
+  to { text-shadow: 0 0 35px #f8d77b, 0 0 70px #b38a36; }
+}
+
+.script {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(30px, 6vw, 48px);
+  color: #eacb7e;
+}
+
+.rings {
+  font-size: 100px;
+  margin: 30px 0;
+  filter: drop-shadow(0 0 20px #d9b75e);
+  animation: ringFloat 4s ease-in-out infinite;
+}
+
+@keyframes ringFloat {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.subtitle {
+  letter-spacing: 3px;
+  font-size: 12px;
+  color: #e6d7ae;
+  margin-top: 15px;
+}
+
+.welcome { margin-top: 30px; }
+
+button {
+  background: linear-gradient(135deg, #e8cc7a, #a67c32);
+  border: 1px solid #f8e5aa;
+  color: #14251a;
+  padding: 14px 27px;
+  border-radius: 30px;
+  font-family: Cinzel, serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  margin: 12px;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 25px #d8b45b;
+}
+
+section {
+  position: relative;
+  z-index: 2;
+  padding: 90px 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+h2 {
+  font-family: Cinzel, serif;
+  font-size: clamp(23px, 5vw, 35px);
+  color: #edcf80;
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin-bottom: 28px;
+}
+
+.line {
+  width: 100px;
+  height: 1px;
+  background: #d6b45d;
+  margin: 25px auto;
+}
+
+.message {
+  line-height: 2.1;
+  font-size: 17px;
+  color: #f1e8d1;
+}
+
+.dua {
+  border: 1px solid #a88b4c;
+  border-radius: 20px;
+  padding: 35px 25px;
+  background: linear-gradient(145deg, #123c2b99, #071a1499);
+  box-shadow: 0 0 35px #c6a44b19;
+  line-height: 2.1;
+  font-size: 17px;
+}
+
+.gift {
+  font-size: 100px;
+  display: inline-block;
+  cursor: pointer;
+  transition: .5s;
+  filter: drop-shadow(0 0 15px #d6b45d);
+  animation: giftFloat 3s infinite;
+  margin-top: 35px;
+}
+
+@keyframes giftFloat {
+  50% { transform: translateY(-12px); }
+}
+
+.gift:hover {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.gift-hint {
+  color: #e5c77a;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+  color: #f4d78d;
+  font-family: 'Great Vibes', cursive;
+  font-size: 34px;
+  line-height: 1.5;
+  animation: fade 1.5s;
+}
+
+.roses {
+  font-size: 30px;
+  letter-spacing: 12px;
+  margin: 30px 0;
+  animation: fade 3s infinite alternate;
+}
+
+.closing { margin-top: 25px; }
+
+footer {
+  padding: 55px 15px;
+  font-family: Cinzel, serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #cdb77d;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 500px) {
+  .message, .dua { font-size: 15px; }
+  section { padding: 65px 22px; }
+}
